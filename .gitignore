@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.swp
+cache/
+results/
+
+# collected run files, the collection script and internal notes (local only)
+/input/
+/collect_logs.sh
+/archive_results.sh
+/.archive/
+/notes/
+
+# tests (local only)
+/tests/
+
+# remote harness (local only)
+/.remote/
+
+# tables and figures written by src/paper.py
+/paper/
