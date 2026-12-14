@@ -412,7 +412,7 @@ def figure_accuracy_tokens(runs, path):
     budgeted, unbudgeted = data
     plt.rcParams.update({"pdf.fonttype": 42, "font.size": 8, "axes.edgecolor": MUTED, "axes.labelcolor": INK,
                          "xtick.color": MUTED, "ytick.color": MUTED})
-    fig, ax = plt.subplots(figsize=(SIZE[0], 1.8))
+    fig, ax = plt.subplots(figsize=(SIZE[0], 1.9))
     series = {m: [(t, c, sd) for _, c, t, sd in vs] for m, vs in budgeted.items()}
     series.update({m: [(t, c, sd)] for m, (c, t, sd) in unbudgeted.items()})
     front = pareto([(t, c) for vs in series.values() for t, c, _ in vs])
@@ -473,7 +473,7 @@ def figure_time(runs, path):
         return False
     budgeted, unbudgeted = data
     budget_style()
-    fig, ax = plt.subplots(figsize=(SIZE[0], 2.0))
+    fig, ax = plt.subplots(figsize=(SIZE[0], 2.1))
     series = {m: [(retrieval_time(runs.get(m, "cwq-test", b)), c) for b, c, _, _ in vs] for m, vs in budgeted.items()}
     series.update({m: [(retrieval_time(runs.get(m, "cwq-test")), c)] for m, (c, _, _) in unbudgeted.items()})
     label = {"color": INK, "fontsize": 6.5, "textcoords": "offset points",
